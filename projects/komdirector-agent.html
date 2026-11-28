@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ИИ-агент «Коммерческий директор» — внедрение · Портфолио</title>
+  <meta name="description" content="Внедрённый ИИ-агент для торговой компании: бот-секретарь в мессенджере MAX, отчёты из 1С по OData, дашборды планов и факта, работа с дебиторкой, сегментация клиентов.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../index.html">
+      <span class="mark">АЩ</span>
+      <span><span class="name">Александр Щербин</span><span class="role">AI Engineer</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Навигация">
+      <a href="../index.html#works">Все работы</a>
+      <a href="../index.html#contact" class="cta">Связаться</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <a class="back rise" href="../index.html#works">← Все работы</a>
+      <p class="kicker rise d1">ИИ-агенты · Внедрение в бизнесе · Кейс</p>
+      <h1 class="rise d2">ИИ-агент<br>«Коммерческий директор»</h1>
+      <p class="lead rise d3">
+        Не прототип, а действующий агент для реальной торговой компании:
+        руководители получают отчёты и сводки, не открывая ни 1С, ни Excel.
+      </p>
+      <div class="p-meta rise d4">
+        <div class="cell"><div class="k">Роль</div><div class="v">Проектирование + внедрение</div></div>
+        <div class="cell"><div class="k">Статус</div><div class="v ok">Внедрён, работает</div></div>
+        <div class="cell"><div class="k">Платформа</div><div class="v">MAX · VPS · 1С</div></div>
+        <div class="cell"><div class="k">Год</div><div class="v">2026</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap p-main">
+    <div class="col-text">
+      <h2>Постановка</h2>
+      <p>
+        У торговой компании классическая боль: коммерческие данные живут в 1С, а руководителям нужны
+        ответы на ладони — «как продажи, как деньги, кто из клиентов просрочил платёж». Я спроектировал
+        и внедрил ИИ-агента, который живёт в корпоративном мессенджере и доставляет данные сам.
+      </p>
+
+      <h2>Что делает агент</h2>
+      <ul>
+        <li><strong>Бот-секретарь в MAX</strong> — работает на сервере VPS, постоянно: приветствия, ответы, отчёты по кнопке</li>
+        <li><strong>Отчётность из 1С</strong> — подключение к учётной системе по OData, регулярные сводки продаж и денег по месяцам</li>
+        <li><strong>Дашборд планов и факта</strong> — продажа/деньги/клиентские метрики против плана, закрытие месяца, сравнение с прошлым годом</li>
+        <li><strong>Дебиторская задолженность</strong> — сверки по контрагентам, рассылки по просрочке прямо из агента</li>
+        <li><strong>Сегментация клиентов</strong> — матрица ABC / XYZ / RFM, маршруты и клиенты по направлениям</li>
+        <li><strong>Инфраструктура</strong> — Python-эмулятор на сервере, синхронизация артефактов, приватные ключи через env; вычисления — Excel MCP + локальный рантайм</li>
+      </ul>
+
+      <div class="note">
+        Кейс обезличен: имена, суммы и внутренние документы компании не раскрываются.
+        Схему интеграции и подход к внедрению показываю охотно — приходите на демо.
+      </div>
+
+      <h2>Почему это важно</h2>
+      <p>
+        Это доказательство, что ИИ-агенты — не хайп с чат-ботами, а инструмент, который уже сегодня
+        экономит часы руководителей ежедневно. Тот же подход масштабируется на отделы:
+        продажи, логистика, закупка — у каждого свой агент с KPI.
+      </p>
+    </div>
+
+    <aside class="p-side">
+      <div class="side-card">
+        <div class="t">Стек</div>
+        <div class="stack-chips">
+          <span>MAX Bot API</span><span>Python</span><span>1С · OData</span><span>Excel MCP</span>
+          <span>ABC / XYZ / RFM</span><span>VPS РФ</span><span>env-секреты</span>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="t">Факты</div>
+        <ol>
+          <li>Живое внедрение, не демо</li>
+          <li>Данные 1С → агент → мессенджер, без лишних шагов</li>
+          <li>Месяц закрывается сверкой с планом автоматически</li>
+          <li>Схема воспроизводима для других отделов</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap shots">
+    <figure class="shot phone">
+      <div class="plate"><div class="hint">// скрин: бот в MAX<br>добавим</div></div>
+      <figcaption>Отчёт агенту в мессенджере</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><div class="hint">// скрин: сводка<br>добавим</div></div>
+      <figcaption>Ежедневная сводка показателей</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap p-foot">
+    <a class="btn" href="../index.html#works">← К списку работ</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap footer">
+    <span>© <span id="year">2026</span> Александр Щербин</span>
+    <span class="mono">ИИ-агент · Внедрение</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KFRM (KeyFrame) — DJ-ассистент · Портфолио</title>
+  <meta name="description" content="KFRM (KeyFrame) — десктопный DJ-ассистент: анализ аудио, Камелот-миксы, плейлисты, экспорт в Denon/Rekordbox. Electron, React, FastAPI, Python.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../index.html">
+      <span class="mark">АЩ</span>
+      <span><span class="name">Александр Щербин</span><span class="role">AI Engineer</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Навигация">
+      <a href="../index.html#works">Все работы</a>
+      <a href="../index.html#contact" class="cta">Связаться</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <a class="back rise" href="../index.html#works">← Все работы</a>
+      <p class="kicker rise d1">Десктоп · Кодирование аудио · Личное</p>
+      <h1 class="rise d2">KFRM<br>KeyFrame</h1>
+      <p class="lead rise d3">
+        Флагманский проект: настольная программа для диджеев — от подбора трека до сета,
+        готового для проигрывания на клубной установке.
+      </p>
+      <div class="p-meta rise d4">
+        <div class="cell"><div class="k">Роль</div><div class="v">Один разработчик</div></div>
+        <div class="cell"><div class="k">Статус</div><div class="v ok">Рабочая версия</div></div>
+        <div class="cell"><div class="k">Платформа</div><div class="v">macOS · десктоп</div></div>
+        <div class="cell"><div class="k">Год</div><div class="v">2024–2026</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap p-main">
+    <div class="col-text">
+      <h2>Задача</h2>
+      <p>
+        Диджею в день сета нужно десяток источников: чарты, тональности, BPM, структура треков,
+        согласованность сета. KFRM собирает всё в одной программе — и делает за диджея аналитическую
+        работу, оставляя ему творчество.
+      </p>
+
+      <h2>Что умеет</h2>
+      <ul>
+        <li><strong>Подбор музыки в 40+ жанрах</strong> — от house и techno до drum&nbsp;&amp;&nbsp;bass, latin и chill-out: Топ-100, чарты и новинки Beatport прямо в карточке трека</li>
+        <li><strong>Скачивание</strong> — yt-dlp → MP3 через встроенный ffmpeg</li>
+        <li><strong>Анализ аудио</strong> — Essentia: BPM, бит-грид, тональность → код Камелота, энергия, структура (интро / билд / дроп / аутро)</li>
+        <li><strong>Автоматические hot cues</strong> — расставляются по структуре трека</li>
+        <li><strong>Плейлисты-сеты</strong> — по кругу Камелота с энергодугой и плавными BPM-переходами</li>
+        <li><strong>Экспорт для установок</strong> — Denon DJ / Engine DJ (Rekordbox XML + ID3-теги + генератор .dmc)</li>
+      </ul>
+
+      <h2>Инженерные решения</h2>
+      <p>
+        Фронт — Electron + React, бэкенд — Python FastAPI, два локальных хранилища на SQLite.
+        Приложение запускается с иконки на рабочем столе как обычный продукт — под капотом свой
+        лаунчер-бинарник (Mach-O), который обошёл защиту macOS на папку «Документы»: шелл-скрипт
+        не получал разрешение macOS «Полный доступ к диску», а настоящий бинарь с собственной «личностью» — получил.
+      </p>
+      <div class="note">
+        Проект прошёл путь от папки в Downloads до самостоятельного продуктового репозитория
+        с приватным git — со всеми переносами, патчами абсолютных путей и пересборкой лаунчера.
+      </div>
+    </div>
+
+    <aside class="p-side">
+      <div class="side-card">
+        <div class="t">Стек</div>
+        <div class="stack-chips">
+          <span>Electron</span><span>React</span><span>Vite</span><span>Python</span><span>FastAPI</span>
+          <span>uvicorn</span><span>SQLite</span><span>Essentia</span><span>yt-dlp</span><span>ffmpeg</span><span>Mach-O launcher</span>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="t">Факты</div>
+        <ol>
+          <li>Полный цикл: библиотека → анализ → сет → установка клуба</li>
+          <li>Круг Камелота → автоматическая совместимость миксов</li>
+          <li>Свой бинарник-лаунчер против защиты Documents в macOS</li>
+          <li>Развивается по моим же идеям — диджействую сам</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap shots" id="shots">
+    <figure class="shot">
+      <div class="plate"><img src="../assets/kf-discover.jpg" alt="Подбор треков: 40+ жанров, чарты Beatport с BPM и тональностями" loading="lazy"></div>
+      <figcaption>Подбор треков: 40+ жанров, чарты Beatport с BPM и тональностью в карточке</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="plate"><img src="../assets/kf-wave.jpg" alt="Играющий трек: цветная вейвформа с маркерами структуры" loading="lazy"></div>
+      <figcaption>Живой плеер: цветная вейвформа с маркерами дропа, билда и аутро</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="plate"><img src="../assets/kf-library.jpg" alt="Библиотека: BPM, тональность, Камелот, hot cues, экспорт" loading="lazy"></div>
+      <figcaption>Библиотека: анализ Essentia, Камелот, hot cues, экспорт в Denon/Rekordbox</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="plate"><img src="../assets/kf-playlists.jpg" alt="Генератор сета на круге Камелота с экспортом в диджейский софт" loading="lazy"></div>
+      <figcaption>Генератор сета на круге Камелота: гармоничный свод, энергодуга, плавные BPM</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap p-foot">
+    <a class="btn" href="../index.html#works">← К списку работ</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap footer">
+    <span>© <span id="year">2026</span> Александр Щербин</span>
+    <span class="mono">KFRM · KeyFrame</span>
+  </div>
+</footer>
+
+</body>
+</html>

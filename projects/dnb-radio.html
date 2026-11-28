@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DnB Radio — мобильное радио с freemium · Портфолио</title>
+  <meta name="description" content="DnB Radio (Radio Sherb) — Flutter-приложение drum-and-bass радио: жанры, запись эфиров, paywall с офлайн-кодами активации, релизные сборки iOS и Android.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../index.html">
+      <span class="mark">АЩ</span>
+      <span><span class="name">Александр Щербин</span><span class="role">AI Engineer</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Навигация">
+      <a href="../index.html#works">Все работы</a>
+      <a href="../index.html#contact" class="cta">Связаться</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <a class="back rise" href="../index.html#works">← Все работы</a>
+      <p class="kicker rise d1">Mobile · Аудио · Монетизация</p>
+      <h1 class="rise d2">DnB Radio</h1>
+      <p class="lead rise d3">
+        Многожанровое радио на телефон: drum&nbsp;&amp;&nbsp;bass, deep house, techno, trance, rock, chill-out —
+        с записью эфиров на устройство, избранным и винил-анимацией. Релизные сборки iOS и Android.
+      </p>
+      <div class="p-meta rise d4">
+        <div class="cell"><div class="k">Роль</div><div class="v">Один разработчик</div></div>
+        <div class="cell"><div class="k">Статус</div><div class="v ok">Сборки готовы</div></div>
+        <div class="cell"><div class="k">Платформа</div><div class="v">iOS · Android</div></div>
+        <div class="cell"><div class="k">Год</div><div class="v">2026</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap p-main">
+    <div class="col-text">
+      <h2>Задача</h2>
+      <p>
+        Довести любительский радио-лаунчер до продукта с монетизацией: две версии
+        (Free / Pro) с честной границей — лимит длительности записи эфира в Free,
+        полный функционал в Pro. Отдельный вопрос — как продавать доступ без магазинов:
+        решил офлайн-кодами активации.
+      </p>
+
+      <h2>Что реализовано</h2>
+      <ul>
+        <li><strong>Freemium-модель</strong> — тиры Free / Pro / Full: paywall с офлайн-кодами активации без интернета и без магазинов (в Free — лимит длительности записи)</li>
+        <li><strong>Многожанровые коллекции</strong> — Drum & Bass, Deep House, Techno, Trance, Rock, Chill Out: десятки станций от Pirate Station до SomaFM</li>
+        <li><strong>Запись эфиров</strong> — плеер + запись стрима на устройство, в Pro без лимитов</li>
+        <li><strong>iOS-релиз</strong> — .ipa Free и Full, фикс хранения записей между переустановками (iOS меняет UUID контейнера — абсолютные пути ломались)</li>
+        <li><strong>Android-релиз</strong> — подписанные release-APK с собственным keystore, фикс фонового аудио (audio_service)</li>
+        <li><strong>UX</strong> — жанровые плитки, избранное, винил-анимация, бренд «Radio Sherb»</li>
+      </ul>
+
+      <div class="note">
+        Самый интересный баг: записи переставали играть после переустановки приложения —
+        iOS при каждой установке переносит контейнер по новому UUID. Хранение только имени файла
+        с восстановлением пути при запуске решило проблему и заодно почистило дубли из списка.
+      </div>
+    </div>
+
+    <aside class="p-side">
+      <div class="side-card">
+        <div class="t">Стек</div>
+        <div class="stack-chips">
+          <span>Flutter / Dart</span><span>audio_service</span><span>Freemium</span>
+          <span>Лицензии офлайн</span><span>iOS .ipa</span><span>Android .apk</span><span>Keystore</span>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="t">Факты</div>
+        <ol>
+          <li>Две рабочие сборки на каждую платформу</li>
+          <li>Paywall и коды активации — без сервера и магазинов</li>
+          <li>Миграция хранилища против UUID-миграций iOS</li>
+          <li>Собственный релизный keystore для Android</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap shots">
+    <figure class="shot phone">
+      <div class="plate"><img src="../assets/dnb-genres.jpg" alt="Жанровые коллекции: Drum & Bass, Deep House, Techno, Trance, Rock, Chill Out" loading="lazy"></div>
+      <figcaption>Жанровые коллекции — от Drum&nbsp;&&nbsp;Bass до Chill&nbsp;Out</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><img src="../assets/dnb-stations.jpg" alt="Станции Drum & Bass: Pirate Station, Neurofunk, Darkside, SomaFM" loading="lazy"></div>
+      <figcaption>Станции внутри жанра: Pirate Station, Neurofunk, Darkside…</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><img src="../assets/dnb-favorites.jpg" alt="Избранное и активация PRO офлайн-кодом" loading="lazy"></div>
+      <figcaption>Избранное и активация Pro офлайн-кодом — без магазинов</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><img src="../assets/dnb-records.jpg" alt="Записи эфиров на устройстве" loading="lazy"></div>
+      <figcaption>Записи эфиров — с плейбеком и отправкой</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap p-foot">
+    <a class="btn" href="../index.html#works">← К списку работ</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap footer">
+    <span>© <span id="year">2026</span> Александр Щербин</span>
+    <span class="mono">DnB Radio · Radio Sherb</span>
+  </div>
+</footer>
+
+</body>
+</html>

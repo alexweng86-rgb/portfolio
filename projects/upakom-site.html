@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dv-upakom.ru — промышленный каталог + бот · Портфолио</title>
+  <meta name="description" content="dv-upakom.ru — сайт-каталог упаковки: PWA, сотни позиций с фото, приём заказов через бота MAX, скрипты обновления каталога, GitHub Pages + домен.">
+  <meta name="color-scheme" content="dark">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../index.html">
+      <span class="mark">АЩ</span>
+      <span><span class="name">Александр Щербин</span><span class="role">AI Engineer</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Навигация">
+      <a href="../index.html#works">Все работы</a>
+      <a href="../index.html#contact" class="cta">Связаться</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <a class="back rise" href="../index.html#works">← Все работы</a>
+      <p class="kicker rise d1">Сайт · Внедрение · Работает в проде</p>
+      <h1 class="rise d2">dv-upakom.ru</h1>
+      <p class="lead rise d3">
+        Сайт-каталог упаковочной компании: сотни товарных позиций с фотографиями,
+        PWA-обвязка, свой домен — и приём заказов прямо через мессенджер.
+      </p>
+      <div class="p-meta rise d4">
+        <div class="cell"><div class="k">Роль</div><div class="v">Разработка под ключ</div></div>
+        <div class="cell"><div class="k">Статус</div><div class="v ok">Живой сайт</div></div>
+        <div class="cell"><div class="k">Платформа</div><div class="v">Web · PWA</div></div>
+        <div class="cell"><div class="k">Год</div><div class="v">2025–2026</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap p-main">
+    <div class="col-text">
+      <h2>Что сделано</h2>
+      <ul>
+        <li><strong>Каталог сотен позиций</strong> — фотографии товаров собраны партиями с сайтов поставщиков, структура данных отделена от вёрстки</li>
+        <li><strong>Скриптовый пайплайн каталога</strong> — обновление позиций без правки страниц, Python-скрипты формируют данные</li>
+        <li><strong>PWA</strong> — manifest, иконки, favicon: сайт ставится на телефон как приложение</li>
+        <li><strong>Бот в мессенджере MAX</strong> — умное меню, сценарий «Перезвоните мне», состояние диалога, кликабельные упоминания; формы сайта шлют заявки напрямую в MAX API</li>
+        <li><strong>Брендинг</strong> — утверждённый логотип, иконки 512/192</li>
+        <li><strong>Хостинг</strong> — GitHub Pages + домен <strong>dv-upakom.ru</strong></li>
+      </ul>
+
+      <h2>Подход</h2>
+      <p>
+        Статическая архитектура без бэкенда: каталог — данные, страницы — вёрстка,
+        вся динамика заявок — в облаке-воркере. Это делает сайт быстрым, дешёвым в поддержке
+        и устойчивым, а заказы принимаются там, где клиент реально сидит — в мессенджере.
+      </p>
+      <div class="link-line">
+        <a class="btn primary" href="https://dv-upakom.ru" target="_blank" rel="noopener">Открыть живой сайт →</a>
+      </div>
+    </div>
+
+    <aside class="p-side">
+      <div class="side-card">
+        <div class="t">Стек</div>
+        <div class="stack-chips">
+          <span>HTML / CSS / JS</span><span>PWA</span><span>GitHub Pages</span>
+          <span>MAX Bot API</span><span>Cloudflare Worker</span><span>KV</span><span>Python</span>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="t">Факты</div>
+        <ol>
+          <li>Работает на реальный бизнес — заказы идут через бота</li>
+          <li>Каталог обновляется одной командой скрипта</li>
+          <li>Свой домен, PWA-иконка на домашнем экране</li>
+          <li>Заявки: сайт-форма → бот владельцу мгновенно</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap shots">
+    <figure class="shot">
+      <div class="plate"><div class="hint">// скрин: главная<br>добавим</div></div>
+      <figcaption>Главная страница каталога</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="plate"><div class="hint">// скрин: карточка товара<br>добавим</div></div>
+      <figcaption>Карточка товара с фото</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><div class="hint">// скрин: мобильный<br>добавим</div></div>
+      <figcaption>Мобильная версия (PWA)</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><div class="hint">// скрин: бот MAX<br>добавим</div></div>
+      <figcaption>Бот заказа в MAX</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap p-foot">
+    <a class="btn" href="../index.html#works">← К списку работ</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap footer">
+    <span>© <span id="year">2026</span> Александр Щербин</span>
+    <span class="mono">dv-upakom.ru</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ИИ-шлюз ai-inzhener.ru — ассистент, бот, 152-ФЗ · Портфолио</title>
+  <meta name="description" content="Собственный ИИ-контур: умный ассистент на GigaChat, омниканальность сайт + MAX, обезличивание персональных данных, FastAPI, Docker, PostgreSQL на VPS в РФ.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../index.html">
+      <span class="mark">АЩ</span>
+      <span><span class="name">Александр Щербин</span><span class="role">AI Engineer</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Навигация">
+      <a href="../index.html#works">Все работы</a>
+      <a href="../index.html#contact" class="cta">Связаться</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <a class="back rise" href="../index.html#works">← Все работы</a>
+      <p class="kicker rise d1">LLM · Backend · Инфраструктура · В проде</p>
+      <h1 class="rise d2">ИИ-шлюз<br>ai-inzhener.ru</h1>
+      <p class="lead rise d3">
+        Самостоятельная инженерная работа: живой умный ассистент на GigaChat, единая история клиента
+        между сайтом и мессенджером, юридически корректная работа с персональными данными —
+        и всё это на сервере в Российской Федерации.
+      </p>
+      <div class="p-meta rise d4">
+        <div class="cell"><div class="k">Роль</div><div class="v">Полный цикл: код + инфра</div></div>
+        <div class="cell"><div class="k">Статус</div><div class="v ok">Живой контур</div></div>
+        <div class="cell"><div class="k">Платформа</div><div class="v">Web API · VPS РФ</div></div>
+        <div class="cell"><div class="k">Год</div><div class="v">2026</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap p-main">
+    <div class="col-text">
+      <h2>Что это</h2>
+      <p>
+        Омниканальный шлюз, который связывает сайт и мессенджер MAX с LLM (GigaChat от Сбера) —
+        с профилем клиента, историей диалога и защитным слоем персональных данных.
+        Один и тот же клиент получает связный диалог, откуда бы ни написал.
+      </p>
+
+      <h2>Инженерная начинка</h2>
+      <ul>
+        <li><strong>LLM-слой</strong> — GigaChat с настоящим OAuth-циклом Сбера (Basic key → JWT → Bearer, кэш токена, автообновление при 401)</li>
+        <li><strong>Session Router</strong> — «Единый Profile ID»: склейка веб-сессии и мессенджера по привязке, токену в сообщении и хэшу контакта</li>
+        <li><strong>Guardrails ПД (152-ФЗ)</strong> — телефон, e-mail, паспорт, ИНН, карта, ФИО превращаются в плейсхолдеры до отправки в LLM; оригиналы — только в БД в РФ; валидация ответа на утечки</li>
+        <li><strong>Контактный поток</strong> — распознавание контакта в свободной форме (сплошной телефон ≠ ИНН) и пересылка владельцу вместе с темой беседы в дайджесте</li>
+        <li><strong>Бот MAX</strong> — приветствие с карточками услуг, обработка «Начать» и инлайн-кнопок, вебхуки по официальному OpenAPI MAX</li>
+        <li><strong>Инфраструктура</strong> — Docker (Один контейнер: FastAPI + статика), PostgreSQL/pgvector, nginx с TLS 1.2 (специфика российских сетей), VPS в РФ, secrets только через env</li>
+        <li><strong>Качество</strong> — 23 pytest-теста зелёные, смоук-прогоны на проде, E2E через реальный мессенджер</li>
+      </ul>
+
+      <div class="note">
+        Путь к хостингу сам стал кейсом: пять провайдеров испробовано, диагностика TLS-SNI-фильтрации
+        в российских сетях, итог — устойчивый контур на VPS в РФ. Это вошло в мой плейбук «сайт + ассистент + бот под ключ».
+      </div>
+
+      <div class="link-line">
+        <a class="btn primary" href="https://ai-inzhener.ru" target="_blank" rel="noopener">Открыть сайт →</a>
+      </div>
+    </div>
+
+    <aside class="p-side">
+      <div class="side-card">
+        <div class="t">Стек</div>
+        <div class="stack-chips">
+          <span>Python</span><span>FastAPI</span><span>GigaChat</span><span>PostgreSQL</span>
+          <span>pgvector</span><span>Docker</span><span>nginx</span><span>MAX Bot API</span>
+          <span>OAuth (Сбер)</span><span>152-ФЗ guardrails</span><span>pytest</span>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="t">Факты</div>
+        <ol>
+          <li>Реальный контур: сайт, чат и бот работают на одном шлюзе</li>
+          <li>Персональные данные обезличиваются до LLM автоматически</li>
+          <li>Единый профиль клиента между каналом сайта и мессенджером</li>
+          <li>Всё хостится в РФ — никакого «пролетания» ПД за рубеж</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap shots">
+    <figure class="shot">
+      <div class="plate"><img src="../assets/gw-desktop.jpg" alt="Сайт ai-inzhener.ru: услуги и умный ассистент" loading="lazy"></div>
+      <figcaption>Сайт-визитка на своём шлюзе: контент + живой ИИ-чат</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><img src="../assets/gw-mobile.jpg" alt="Мобильная версия сайта с чат-ассистентом" loading="lazy"></div>
+      <figcaption>Мобильная версия: чат-ассистент на GigaChat</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap p-foot">
+    <a class="btn" href="../index.html#works">← К списку работ</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap footer">
+    <span>© <span id="year">2026</span> Александр Щербин</span>
+    <span class="mono">ai-inzhener.ru</span>
+  </div>
+</footer>
+
+</body>
+</html>

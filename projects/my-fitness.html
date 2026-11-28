@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Fitness — тренажёрка на iPhone и Watch · Портфолио</title>
+  <meta name="description" content="My Fitness — Flutter-приложение тренажёрки: база упражнений с медиа, конструктор тренировок, синхронизация с Apple Watch по WCSession.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../index.html">
+      <span class="mark">АЩ</span>
+      <span><span class="name">Александр Щербин</span><span class="role">AI Engineer</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Навигация">
+      <a href="../index.html#works">Все работы</a>
+      <a href="../index.html#contact" class="cta">Связаться</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <a class="back rise" href="../index.html#works">← Все работы</a>
+      <p class="kicker rise d1">Mobile · iPhone + Apple Watch · Здоровье</p>
+      <h1 class="rise d2">My Fitness</h1>
+      <p class="lead rise d3">
+        Тренажёрка в кармане: база упражнений с видео, конструктор тренировок с мульти-выбором
+        и живая связка «телефон ↔ часы» во время занятия.
+      </p>
+      <div class="p-meta rise d4">
+        <div class="cell"><div class="k">Роль</div><div class="v">Один разработчик</div></div>
+        <div class="cell"><div class="k">Статус</div><div class="v ok">Запущен на устройствах</div></div>
+        <div class="cell"><div class="k">Платформа</div><div class="v">iOS · Apple Watch</div></div>
+        <div class="cell"><div class="k">Год</div><div class="v">2026</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap p-main">
+    <div class="col-text">
+      <h2>Что внутри</h2>
+      <ul>
+        <li><strong>170+ упражнений</strong> — структурировано по группам мышц, включая Smith-машину</li>
+        <li><strong>Медиа-база</strong> — анимации упражнений, своя пайплайн-перегенерация через скрипты</li>
+        <li><strong>Конструктор тренировок</strong> — пикер v2: мульти-выбор, предпросмотр, ручки порядка</li>
+        <li><strong>Apple Watch</strong> — WCSession-связка: контролируешь подходы прямо с часов</li>
+        <li><strong>Установка на устройства</strong> — сборка и развёртывание через xcodebuild + devicectl (без TestFlight)</li>
+      </ul>
+
+      <h2>Инженерное</h2>
+      <p>
+        Основная сложность — двухэкранная логика: держать состояние тренировки между iPhone и Watch,
+        чтобы подходы, вес и паузы были синхронны. Отдельная ветка работ — автоматизация сборки
+        и установки бандла на конкретное устройство с телефона, минуя магазин.
+      </p>
+    </div>
+
+    <aside class="p-side">
+      <div class="side-card">
+        <div class="t">Стек</div>
+        <div class="stack-chips">
+          <span>Flutter</span><span>Dart</span><span>WCSession</span><span>Swift</span>
+          <span>xcodebuild</span><span>devicectl</span><span>SQLite</span>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="t">Факты</div>
+        <ol>
+          <li>Живёт на моих iPhone и Watch ежедневно</li>
+          <li>Двухэкранная синхронизация тренировки</li>
+          <li>Собственный пайплайн медиа-базы упражнений</li>
+          <li>Установка сборок напрямую по Wi-Fi</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap shots">
+    <figure class="shot phone">
+      <div class="plate"><img src="../assets/fit-workout.jpg" alt="Активная тренировка: подходы, повторения, отдых" loading="lazy"></div>
+      <figcaption>Активная тренировка: подходы, повторения, таймеры отдыха</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><img src="../assets/fit-exercises.jpg" alt="Каталог упражнений с фильтрами по группам мышц" loading="lazy"></div>
+      <figcaption>Каталог упражнений с фильтрами и медиа на карточке</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><img src="../assets/fit-programs.jpg" alt="Шаблоны программ тренировок" loading="lazy"></div>
+      <figcaption>Шаблоны программ — конструктор с мульти-выбором</figcaption>
+    </figure>
+    <figure class="shot phone">
+      <div class="plate"><img src="../assets/fit-schedule.jpg" alt="Расписание недели" loading="lazy"></div>
+      <figcaption>Расписание недели по дням</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap p-foot">
+    <a class="btn" href="../index.html#works">← К списку работ</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap footer">
+    <span>© <span id="year">2026</span> Александр Щербин</span>
+    <span class="mono">My Fitness</span>
+  </div>
+</footer>
+
+</body>
+</html>
